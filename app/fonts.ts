@@ -14,9 +14,9 @@ export const helloParisSerif = localFont({
   display: "swap",
 });
 
-// Configuration for Fibonacci Icons (symbol font)
-export const fibonacciIcons = localFont({
-  src: "./fonts/Fibonacci-icons-font.ttf",
-  variable: "--font-fibonacci-icons",
+// Configuration for Alma Creatia Icons (symbol font)
+export const almaCreatiaIcons = localFont({
+  src: "./fonts/AlmaCreatia-icons-font.woff2",
+  variable: "--font-alma-creatia-icons",
   display: "swap",
 });

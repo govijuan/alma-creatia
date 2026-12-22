@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Montserrat } from "next/font/google";
-import { theSeasons, helloParisSerif, fibonacciIcons } from "./fonts";
+import { theSeasons, helloParisSerif, almaCreatiaIcons } from "./fonts";
 import "./globals.css";
 
 const montserrat = Montserrat({
@@ -21,7 +21,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${montserrat.variable} ${theSeasons.variable} ${helloParisSerif.variable} ${fibonacciIcons.variable} antialiased`}
+        className={`${montserrat.variable} ${theSeasons.variable} ${helloParisSerif.variable} ${almaCreatiaIcons.variable} antialiased`}
       >
         {children}
       </body>

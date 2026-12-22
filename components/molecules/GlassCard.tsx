@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 interface GlassCardProps {
   title: string;
   content: ReactNode;
-  buttonColor: 'yellow' | 'green' | 'red' | 'blue' | 'violet' | 'pink';
+  buttonColor: 'yellow' | 'green' | 'red' | 'blue' | 'violet' | 'pink' | 'gold';
   linkTxt: string;
   linkUrl: string;
   iconLetter: string;
@@ -42,6 +42,11 @@ const gradientMap = {
     cta: 'linear-gradient(180deg, #fff1f2 0%, #fce7f3 50%, #fbcfe8 100%)',
     text: '#db2777',
   },
+  gold: {
+    icon: 'radial-gradient(circle at 30% 25%, oklch(1 0 0 / 0.2) 0%, transparent 50%), linear-gradient(135deg, #bf953f 0%, #fcf6ba 60%, #b38728 100%)',
+    cta: 'linear-gradient(90deg, #bf953f 0%, #fcf6ba 60%, #b38728 100%)',
+    text: '#a0522d',
+  },
 };
 
 const GlassCard = ({ title, content, buttonColor, linkTxt, linkUrl, iconLetter, link2Txt, link2Url }: GlassCardProps) => {
@@ -58,7 +63,7 @@ const GlassCard = ({ title, content, buttonColor, linkTxt, linkUrl, iconLetter, 
             <div aria-hidden="true" className="relative size-18 mb-3.5">
               <span className="absolute -inset-1.5 rounded-full blur-sm animate-twc17-pulse motion-reduce:animate-none [background:radial-gradient(circle,oklch(0.87_0.11_90/0.4)_0%,transparent_65%)]"></span>
               <div className="relative flex items-center align-middle justify-center size-18 rounded-full shadow-[inset_0_2px_0_oklch(1_0_0/0.5),inset_0_-2px_0_oklch(0.35_0.06_50/0.4),0_8px_20px_-4px_oklch(0.78_0.08_70/0.5),0_0_0_1px_oklch(1_0_0/0.12)]" style={{ background: gradientMap[buttonColor].icon }}>
-                <span className="flex w-full items-center justify-center font-fibonacci text-7xl h-18 pt-3.5" style={{ color: gradientMap[buttonColor].text }}>{ iconLetter }</span>
+                <span className="flex w-full items-center justify-center font-alma-creatia text-7xl h-18 pt-3.5" style={{ color: gradientMap[buttonColor].text }}>{ iconLetter }</span>
               </div>
             </div>
             <h3 className="m-0 mb-2 text-[22px]/[1.2] font-bold tracking-[-0.03em] text-white [background-image:linear-gradient(180deg,#ffffff_0%,oklch(0.87_0.11_90/0.85)_130%)] bg-clip-text text-transparent forced-colors:text-[CanvasText] forced-colors:[-webkit-text-fill-color:CanvasText]">{ title }</h3>
@@ -85,7 +90,7 @@ const GlassCard = ({ title, content, buttonColor, linkTxt, linkUrl, iconLetter, 
           </dl>*/}
 
           <div className="grid grid-cols-[1fr_auto] gap-1.5 mt-auto mb-4">
-          <a href={ linkUrl } className="group/cta inline-flex items-center justify-center gap-1.5 min-h-11 px-4 rounded-2xl no-underline text-[13px] font-bold tracking-[-0.01em] text-twc17-ctaink shadow-[inset_0_1px_0_oklch(1_0_0/0.6),inset_0_-1px_0_oklch(0.35_0.06_50/0.4),0_4px_12px_oklch(0.87_0.11_90/0.4),0_0_0_1px_oklch(0.87_0.11_90/0.3)] transition-[transform,box-shadow] duration-200 hover:-translate-y-px hover:shadow-[inset_0_1px_0_oklch(1_0_0/0.7),inset_0_-1px_0_oklch(0.35_0.06_50/0.4),0_6px_18px_oklch(0.87_0.11_90/0.6),0_0_0_1px_oklch(0.87_0.11_90/0.5)] focus-visible:outline-2 focus-visible:outline-twc17-gilt focus-visible:outline-offset-2 motion-reduce:transition-none motion-reduce:hover:translate-y-0" style={{ color: gradientMap[buttonColor].text, background: gradientMap[buttonColor].cta }}>
+          <a href={ linkUrl } className={`group/cta inline-flex items-center justify-center gap-1.5 min-h-11 px-4 rounded-2xl no-underline text-[13px] font-bold tracking-[-0.01em] text-twc17-ctaink shadow-[inset_0_1px_0_oklch(1_0_0/0.6),inset_0_-1px_0_oklch(0.35_0.06_50/0.4),0_4px_12px_oklch(0.87_0.11_90/0.4),0_0_0_1px_oklch(0.87_0.11_90/0.3)] transition-[transform,box-shadow] duration-200 hover:-translate-y-px hover:shadow-[inset_0_1px_0_oklch(1_0_0/0.7),inset_0_-1px_0_oklch(0.35_0.06_50/0.4),0_6px_18px_oklch(0.87_0.11_90/0.6),0_0_0_1px_oklch(0.87_0.11_90/0.5)] focus-visible:outline-2 focus-visible:outline-twc17-gilt focus-visible:outline-offset-2 motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${buttonColor === 'gold' ? 'animate-shimmer-gold' : ''}`} style={{ color: gradientMap[buttonColor].text, background: gradientMap[buttonColor].cta }}> 
             <span>{ linkTxt }</span>
               <span aria-hidden="true" className="inline-flex items-center transition-transform duration-200 group-hover/cta:translate-x-[3px] motion-reduce:transition-none motion-reduce:group-hover/cta:translate-x-0">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>

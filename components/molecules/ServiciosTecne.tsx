@@ -11,10 +11,10 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "yellow" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "d" as const,
+      iconLetter: "L" as const,
     },
     {
       title: "Arquitectura Cloud & DevOps",
@@ -25,10 +25,10 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "green" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "e" as const,
+      iconLetter: "C" as const,
     },
     {
       title: "Inteligencia Artificial & Machine Learning",
@@ -39,10 +39,10 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "red" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "f" as const,
+      iconLetter: "G" as const,
     },
     {
       title: "Integración de Sistemas & APIs",
@@ -53,10 +53,10 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "blue" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "g" as const,
+      iconLetter: "H" as const,
     },
     {
       title: "Ciberseguridad & Protección de Datos",
@@ -67,10 +67,10 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "violet" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "h" as const,
+      iconLetter: "A" as const,
     },
     {
       title: "Consultoría Tecnológica Estratégica",
@@ -81,17 +81,17 @@ const ServiciosTecne = () => {
           </p>
         </>
       ),
-      buttonColor: "pink" as const,
+      buttonColor: "gold" as const,
       linkTxt: "Ver más",
       linkUrl: "#",
-      iconLetter: "i" as const,
+      iconLetter: "K" as const,
     },
   ] as const;
 
   return (
     <section className="relative w-full py-24 px-4 md:px-16 lg:px-24">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16">
+        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-[var(--ivory)]">
           Soluciones Tecne
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

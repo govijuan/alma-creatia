@@ -10,8 +10,8 @@
     font-family: var(--font-hello-paris), serif;
 }
 
-.font-fibonacci {
-    font-family: var(--font-fibonacci-icons), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+.font-alma-creatia {
+    font-family: var(--font-alma-creatia-icons), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 @custom-variant dark (&:is(.dark *));
@@ -93,6 +93,7 @@
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
     --lead-blue: oklch(0.4252 0.0755 228.4);
+    --ivory: #F4EDE3;
 }
 
 .dark {
@@ -152,4 +153,21 @@
     html {
         @apply font-sans;
     }
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+.animate-shimmer-gold {
+  animation: shimmer 2s linear infinite;
+}
+
+@layer utilities {
+  .bg-gold-shimmer {
+    background: linear-gradient(90deg, #bf953f 0%, #fcf6ba 50%, #b38728 100%);
+    background-size: 200% auto;
+    animation: shimmer 2s linear infinite;
+  }
 }
