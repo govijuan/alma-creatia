@@ -58,7 +58,7 @@ const ContactoPage = () => {
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
             backgroundImage:
-              "url('/backgrounds/hermes-foot-1920x194.jpeg')",
+              "url('/backgrounds/hermes-feet-hd-1920x1080.jpeg')",
           }}
         />
         <div className="absolute inset-0 bg-black/55" />
